@@ -1,0 +1,538 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #0b0d2a;
+    color: #ffffff;
+}
+
+/* ===============================
+   HEADER
+   =============================== */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 70px;
+    background: #07081f;
+}
+
+/* LOGO (IMAGEN) */
+.logo {
+    height: 120px;     /* tamaño base */
+    width: 200px;
+    display: block;
+}
+
+/* NAV */
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.btn-nav {
+    background: #d4af37;
+    color: #07081f;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* ===============================
+   HERO
+   =============================== */
+.hero {
+    display: flex;
+    align-items: center;
+    margin-top: 70px;
+    padding: 0px 70px;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+    max-width: 520px;
+}
+
+.btn-main {
+    background: #d4af37;
+    color: #07081f;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.hero-image img {
+    width: 450px;
+    border-radius: 12px;
+}
+
+
+
+
+
+
+.contact input,
+.contact textarea,
+.contact select {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 0, 0, 0.1);
+    background: #0f1245;
+    color: #fff;
+}
+/* ===============================
+   SERVICES
+   =============================== */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 70px;
+    gap: 30px;
+}
+
+.service-card {
+    background: #12143a;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #d4af37;
+}
+
+.service-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* ===============================
+   CONTACT
+   =============================== */
+.contact {
+    display: flex;
+    padding: 80px 70px;
+    gap: 50px;
+    background: #07081f;
+}
+
+.contact-image img {
+    width: 420px;
+    border-radius: 12px;
+}
+
+.contact-form {
+    flex: 1;
+}
+
+.contact-form h2 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.contact-form p {
+    margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.contact-form .idioma{
+    margin-left: 180px;
+    width: 150px;
+}
+/* SERVICIOS (RADIOS) */
+.servicios {
+    padding-bottom: 15px;
+    margin: 15px;
+    gap: 15px;
+    margin-bottom: 15px;
+    margin-left: 100px;
+}
+
+.opcion {
+    margin: 15px;
+    display: none;
+    padding-bottom: 15px;
+}
+
+.servicios label {
+    
+    margin: 15px;
+    padding: 12px 18px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.opcion:checked + label {
+    border-color: #007bff;
+    background: #e9f2ff;
+    color: #007bff;
+    font-weight: 600;
+
+}
+
+.contact-form button {
+    background: #d4af37;
+    color: #07081f;
+    padding: 12px 25px;
+    border: none;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+
+#text_FechaNacimiento{
+    margin-bottom: 0px;
+}
+#fecha_Cita{
+    margin-bottom: 0px;
+}
+
+
+
+#pagina{
+    color: white;          /* color del texto */
+    background-color: #1e1e1e; /* color de fondo */
+    border: 1px solid #555;
+    padding: 8px;
+    border-radius: 6px;
+}
+#pagina:hover {
+    background-color: #333;
+}
+#pagina:focus {
+    outline: none;
+    border-color: #00bcd4;
+}
+
+
+
+/* ===============================
+   FROM-TO
+   =============================== */
+.from-to {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 0px;
+}
+
+.from-to input {
+    width: 100px;
+    padding: 6px;
+    margin-bottom: 0px;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+.footer {
+    text-align: center;
+    padding: 40px;
+    background: #050616;
+    color: #d4af37;
+}
+.Oficina {
+    text-decoration: none;
+}
+
+/* ===============================
+    FORMULARIOS DESPLEGABLES
+================================ */
+.form-bloque {
+    display: none;
+
+    width: 50%;
+    margin-top: 20px;
+    padding: 25px;
+    margin-left: 120px;
+    background: #0b0d2a;
+    border-radius: 15px;
+    border: 1px solid rgba(212,175,55,0.35);
+    animation: fadeDown 0.3s ease;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===============================
+   RESPONSIVE DESIGN
+   =============================== */
+
+/* Tablets */
+
+
+/* Celulares */
+@media (min-width: 768px) and (max-width: 1024px){
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    nav a {
+        margin-left: 0;
+        padding: 8px 14px;
+        border-radius: 6px;
+        background: #0b0d2a;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero-text p {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+
+    /* SERVICIOS (RADIOS) */
+    .servicios {
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .servicios label {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+    }
+
+    .contact {
+        flex-direction: column;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .contact-image img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .servicios {
+        flex-direction: column;
+    }
+}
+
+
+/* ===============================
+   MEDIA QUERY iPhone 15+
+================================ */
+@media (max-width: 767px) {
+    /* BODY */
+
+    /* TOPBAR */
+    .topbar {
+    display: flex;
+    justify-content: center; /* centra todo el contenido */
+    align-items: center;
+    padding: 25px 70px;
+    gap: 20px; /* espacio entre logo y nav si hay */
+    width: 100%;
+    }
+
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    nav a {
+        margin-left: 0;
+        padding: 8px 14px;
+        border-radius: 6px;
+        background: #0b0d2a;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+
+    .btn-nav {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    /* HERO */
+    .hero {
+        flex-direction: column;
+        margin-top: 30px;
+        padding: 0 15px;
+        gap: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-text p {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .btn-main {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    /* SERVICES */
+    .services {
+        display: flex;
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .service-card h3 {
+        font-size: 18px;
+    }
+
+    /* CONTACT */
+    .contact {
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 20px;
+    }
+
+    .contact-image img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .contact-form h2 {
+        font-size: 22px;
+    }
+
+    .contact-form p {
+        font-size: 14px;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+        padding: 10px;
+    }
+
+    .contact-form .idioma {
+        margin-left: 0;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .contact-form button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* FROM-TO */
+    .from-to {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .from-to input {
+        width: 100%;
+    }
+
+    /* SERVICIOS (RADIOS) */
+    .servicios {
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .servicios label {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    /* FORMULARIOS DESPLEGABLES */
+    .form-bloque {
+        width: 100%;
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 20px 10px;
+        font-size: 13px;
+    }
+}

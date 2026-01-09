@@ -1,0 +1,455 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #0b0d2a;
+    color: #ffffff;
+}
+
+/* ===============================
+   HEADER
+   =============================== */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 70px;
+    background: #07081f;
+}
+
+/* LOGO (IMAGEN) */
+.logo {
+    height: 120px;     /* tamaño base */
+    width: 200px;
+    display: block;
+}
+
+/* NAV */
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.btn-nav {
+    background: #d4af37;
+    color: #07081f;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* ===============================
+   HERO
+   =============================== */
+.hero {
+    display: flex;
+    align-items: center;
+    margin-top: 70px;
+    padding: 0px 70px;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+    max-width: 520px;
+}
+
+.btn-main {
+    background: #d4af37;
+    color: #07081f;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.hero-image img {
+    width: 450px;
+    border-radius: 12px;
+}
+
+
+
+
+
+
+.contact input,
+.contact textarea,
+.contact select {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 0, 0, 0.1);
+    background: #0f1245;
+    color: #fff;
+}
+/* ===============================
+   SERVICES
+   =============================== */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 70px;
+    gap: 30px;
+}
+
+.service-card {
+    background: #12143a;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #d4af37;
+}
+
+.service-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* ===============================
+   CONTACT
+   =============================== */
+.contact {
+    display: flex;
+    padding: 80px 70px;
+    gap: 50px;
+    background: #07081f;
+}
+
+.contact-image img {
+    width: 420px;
+    border-radius: 12px;
+}
+
+.contact-form {
+    flex: 1;
+}
+
+.contact-form h2 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.contact-form p {
+    margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* SERVICIOS (RADIOS) */
+.servicios {
+    padding-bottom: 15px;
+    margin: 15px;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.opcion {
+    margin: 15px;
+    display: none;
+    padding-bottom: 15px;
+}
+
+.servicios label {
+    
+    margin: 15px;
+    padding: 12px 18px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.opcion:checked + label {
+    border-color: #007bff;
+    background: #e9f2ff;
+    color: #007bff;
+    font-weight: 600;
+
+}
+
+.contact-form button {
+    background: #d4af37;
+    color: #07081f;
+    padding: 12px 25px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+.footer {
+    text-align: center;
+    padding: 40px;
+    background: #050616;
+    color: #d4af37;
+}
+.Oficina {
+    text-decoration: none;
+}
+
+/* ===============================
+   FORMULARIOS DESPLEGABLES
+================================ */
+.form-bloque {
+    display: none;
+    margin-right: 50%;
+    margin-top: 20px;
+    padding: 25px;
+    background: #0b0d2a;
+    border-radius: 15px;
+    border: 1px solid rgba(212,175,55,0.35);
+    animation: fadeDown 0.3s ease;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===============================
+   RESPONSIVE DESIGN
+   =============================== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .topbar {
+        padding: 20px 40px;
+    }
+
+    .logo {
+        height: 80px;
+        width: 180px;
+    }
+
+    .hero {
+        padding: 60px 40px;
+    }
+
+    .hero-image img {
+        width: 350px;
+    }
+
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 50px 40px;
+    }
+
+    .contact {
+        padding: 60px 40px;
+    }
+
+    .contact-image img {
+        width: 320px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    nav a {
+        margin-left: 0;
+        padding: 8px 14px;
+        border-radius: 6px;
+        background: #0b0d2a;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero-text p {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+    }
+
+    .contact {
+        flex-direction: column;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .contact-image img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .servicios {
+        flex-direction: column;
+    }
+}
+
+/* Moto G82 / celulares pequeños */
+@media (max-width: 430px) {
+    .logo {
+        height: 80px;
+        width: 180px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 25px 15px;
+        font-size: 14px;
+    }
+}
+
+
+
+/* ===============================
+iPhone 15 en adelante
+   =============================== */
+@media (max-width: 430px) {
+
+    /* Safe area para notch / Dynamic Island */
+    body {
+        padding-top: env(safe-area-inset-top);
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+    }
+
+    /* TOPBAR */
+    .topbar {
+        padding: 14px 16px;
+        gap: 10px;
+    }
+
+    /* LOGO CORREGIDO */
+    .logo {
+        height: 38px;        /* tamaño ideal iPhone */
+        width: auto;         /* evita que se estire */
+        max-width: 140px;
+        object-fit: contain;
+    }
+
+    /* NAV */
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 35px 16px;
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-image img {
+        max-width: 300px;
+        width: 100%;
+    }
+
+    /* SERVICES */
+    .services {
+        padding: 30px 16px;
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+    /* CONTACT */
+    .contact {
+        padding: 35px 16px;
+        gap: 30px;
+    }
+
+    .contact-image img {
+        max-width: 300px;
+        width: 100%;
+    }
+
+    .servicios label {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 22px 16px;
+        font-size: 13px;
+    }
+}
+
+
